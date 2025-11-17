@@ -15,14 +15,14 @@ This system helps business development teams efficiently manage and track sponso
 
 ## Features
 
-✅ Complete CRUD operations for sponsor management
-✅ Search by company name
-✅ Sort by multiple fields (name, status, type, date)
-✅ Export data to Excel
-✅ Contact information management (phone, email, Telegram, LinkedIn)
-✅ Status tracking (Contacted, Presented, Confirmed, Rejected, Signed)
-✅ Responsibility assignment
-✅ Modern, responsive UI with DaisyUI components
+- Complete CRUD operations for sponsor management
+- Search by company name
+- Sort by multiple fields (name, status, type, date)
+- Export data to Excel
+- Contact information management (phone, email, Telegram, LinkedIn)
+- Status tracking (Contacted, Presented, Confirmed, Rejected, Signed)
+- Responsibility assignment
+- Modern, responsive UI with DaisyUI components
 
 ## Project Structure
 
@@ -128,13 +128,13 @@ Frontend will run on `http://localhost:5173`
 
 ### Editing a Sponsor
 
-1. Click the edit icon (✏️) on any sponsor row
+1. Click the edit icon on any sponsor row
 2. Update the information
 3. Click "Update Sponsor" to save changes
 
 ### Deleting a Sponsor
 
-1. Click the delete icon (🗑️) on any sponsor row
+1. Click the delete icon on any sponsor row
 2. Confirm the deletion in the modal
 
 ### Searching & Filtering
@@ -214,4 +214,4 @@ Developed by ViphouS as a full-stack development portfolio project.
 
 ## Contact
 
-For questions or collaboration opportunities, please reach out through [GitHub/LinkedIn/Email].
+For questions or collaboration opportunities, please reach out through [GitHub/Email].
